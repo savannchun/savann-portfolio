@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #818cf8;
+  --color-primary-dark: #6366f1;
+  --color-secondary: #94a3b8;
+  --color-accent: #a78bfa;
+  --color-surface: #0f0a1a;
+  --color-surface-dark: #070412;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(-45deg, #0f0c29, #1a1a3e, #1e0a3c, #0c1a3a, #1a0e2e, #0f2027);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  color: #e2e8f0;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Smooth page transitions - prevent flash on route change */
+#root {
+  min-height: 100vh;
+}
